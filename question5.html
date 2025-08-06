@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+        const lights = ['red', 'yellow', 'green'];
+        // with for loop and nested if 
+        for (i=0; i<lights.length; i++){
+            if(i==0){
+                console.log(lights[0]);
+            }
+            else if(i==1){
+                console.log(lights[1]);
+            }
+            else{
+                console.log(lights[2]);
+            }
+        }
+        // with switch
+        switch(lights){
+            case "red": console.log(lights[0]); break;
+            case "Yellow": console.log(lights[1]); break;
+            case "green": console.log(lights[2]); break;
+            default: console.log(lights)
+        }
+    </script>
+</body>
+</html>

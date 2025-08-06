@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        //calculating the discount ased on criteria
+        function calculateDiscount(price, customerType, isHoliday){
+
+            let type = customerType.toLowerCase();
+            if (price<5000){
+                return price;
+            }
+            else if (price > 5000 && type == "regular"){
+                return (price - price*0.05);
+            }
+
+            else if (price > 5000 && type == "member"){
+                return (price - price*0.1);
+            }
+
+            else if (price > 5000 && type == "vip"){
+                if(isHoliday === true){
+                    return (price - price*0.25);
+                }
+                else
+                return  (price - price*0.2);
+            }
+            
+
+        }
+
+        console.log(calculateDiscount(50000, 'vip', true));
+    </script>
+</body>
+</html>
